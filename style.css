@@ -99,7 +99,9 @@ li {
     width: 100%;
     object-fit: cover;
     display: block;
-    margin-top: 4px;
+    margin: 4px;
+    overflow: hidden;
+    padding: 16px;
 }
 .success-msg {
     display: flex;
@@ -149,18 +151,67 @@ input {
     border-radius: 8px;
     
 }
-input:invalid {
-        border: 2px dashed red;
-      }
 
-      input:valid {
-        border: 2px solid black;
-      }
 label {
     padding-left: var(--space-4);
     font-size: 0.75rem;
     margin-top: 8px;
 }
-.hidden {
+#email-error {
+    
+    color: red;
+    font-size: .75rem;
+    padding-inline: var(--space-4);
+}
+.error {
+    border: 1px dashed red;
+    color: rgba(255, 0, 0, 0.345);
+    
+}
+.label-row{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+ /* destop  */
+ @media (min-width:800px) {
+    body {
+        background-color: var(--Blue-700);
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content:center ;
+    }
+    main {
+        max-width: 900px;
+        margin-inline: auto;
+    }
+    .card {
+        display: flex;
+        flex-direction: row-reverse;
+        gap:8px;
+        background-color: var(--White);
+        border-radius: 8px;
+    }
+    .card-details{
+        margin: calc(var(--space-4) * 4);
+        padding: calc(var(--space-4) * 4);
+        display: flex;
+        flex-direction: column;
+        gap:16px;
+    }
+    .success-msg {
+        border-radius: 8px;
+        display: block;
+        max-width: 450px;
+        min-height: auto;
+    }
+    .Dismiss-btn {
+        margin-top: 24px;
+    }
+ }
+
+ .hidden {
     display: none;
 }

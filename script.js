@@ -2,41 +2,42 @@ const form = document.getElementById("form");
 const userEmail = document.getElementById("user-email");
 const showMsg = document.getElementById('show-msg');
 const cardDetails = document.querySelector(".card-details");
-const dismissBtn = document.querySelector(".Dismiss-btn");
+const dismissBtn = document.querySelector(".dismiss-btn");
 const cardImg = document.querySelector(".card-img");
+const emailError = document.querySelector("#email-error");
+
 
 
 const email = document.getElementById("mail");
 
-email.addEventListener("input", (event) => {
-    if (email.validity.typeMismatch) {
-        email.setCustomValidity("I am expecting an email address!");
-    } else {
-        email.setCustomValidity("");
 
-    }
-});
 
- function toggleView(isSubmitted){
-    cardDetails.classList.toggle('hidden' , isSubmitted);
-    cardImg.classList.toggle('hidden',isSubmitted);
-    showMsg.classList.toggle('hidden' ,! isSubmitted);
- }
- 
+function toggleView(isSubmitted) {
+    cardDetails.classList.toggle('hidden', isSubmitted);
+    cardImg.classList.toggle('hidden', isSubmitted);
+    showMsg.classList.toggle('hidden', !isSubmitted);
+
+}
+
 const handleSubmit = (e) => {
     e.preventDefault();
-
+    if (!email.validity.valid) {
+        return emailError.textContent = 'Valid email required';
+    }
     const formData = new FormData(e.target);
     const data = Object.fromEntries(formData);
     userEmail.textContent = data.email;
     toggleView(true);
-    
+
 };
 
 form.addEventListener("submit", handleSubmit);
 
 dismissBtn.addEventListener('click', () => {
     toggleView(false)
-    
+    email.classList.remove('error');
+    emailError.textContent = '';
+
+
     form.reset();
 })
