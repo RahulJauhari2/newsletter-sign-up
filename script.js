@@ -22,6 +22,7 @@ function toggleView(isSubmitted) {
 const handleSubmit = (e) => {
     e.preventDefault();
     if (!email.validity.valid) {
+        email.classList.add('error');
         return emailError.textContent = 'Valid email required';
     }
     const formData = new FormData(e.target);
