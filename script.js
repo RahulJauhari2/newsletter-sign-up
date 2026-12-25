@@ -3,6 +3,7 @@ const userEmail = document.getElementById("user-email");
 const showMsg = document.getElementById('show-msg');
 const cardDetails = document.querySelector(".card-details");
 const dismissBtn = document.querySelector(".Dismiss-btn");
+const cardImg = document.querySelector(".card-img");
 
 
 const email = document.getElementById("mail");
@@ -16,24 +17,26 @@ email.addEventListener("input", (event) => {
     }
 });
 
-
+ function toggleView(isSubmitted){
+    cardDetails.classList.toggle('hidden' , isSubmitted);
+    cardImg.classList.toggle('hidden',isSubmitted);
+    showMsg.classList.toggle('hidden' ,! isSubmitted);
+ }
+ 
 const handleSubmit = (e) => {
     e.preventDefault();
 
     const formData = new FormData(e.target);
     const data = Object.fromEntries(formData);
-
-    console.log(data);
     userEmail.textContent = data.email;
-    showMsg.classList.remove('hidden');
-    cardDetails.classList.add('hidden');
+    toggleView(true);
+    
 };
 
 form.addEventListener("submit", handleSubmit);
 
 dismissBtn.addEventListener('click', () => {
-    showMsg.classList.add('hidden');
-    cardDetails.classList.remove('hidden');
+    toggleView(false)
     
     form.reset();
 })

@@ -31,7 +31,7 @@
 
     /* font  */
 
-    --ff:'Roboto' , 'sans-serif';
+    --ff:'Roboto' , sans-serif;
 
     /* space  */
 
@@ -92,6 +92,9 @@ li {
     opacity: 80%;
 
 }
+.card-img {
+    display: block;
+}
 .card-img img {
     width: 100%;
     object-fit: cover;
@@ -118,8 +121,8 @@ img {
     object-fit: cover;
     margin: 16px;
 }
-.Dismiss-btn {
-    margin-top: 250px;
+.dismiss-btn {
+    margin-top: auto;
 }
 }
 .btn {
