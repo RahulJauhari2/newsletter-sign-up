@@ -1,112 +1,145 @@
-# Frontend Mentor - Newsletter sign-up form with success message
+# Frontend Mentor - Newsletter Sign-up Form with Success Message
 
-![Design preview for the Newsletter sign-up form with success message coding challenge](./preview.jpg)
+This is my solution to the [Newsletter sign-up form with success message challenge](https://www.frontendmentor.io/challenges/newsletter-signup-form-with-success-message-3FC1AZbNrv) on Frontend Mentor.
 
-## Welcome! 👋
+This project helped me improve my HTML, CSS, JavaScript, responsive design, and form validation skills.
 
-Thanks for checking out this front-end coding challenge.
+## Table of Contents
 
-[Frontend Mentor](https://www.frontendmentor.io) challenges help you improve your coding skills by building realistic projects.
+- [Overview](#overview)
+  - [The Challenge](#the-challenge)
+  - [Screenshot](#screenshot)
+  - [Links](#links)
+- [My Process](#my-process)
+  - [Built With](#built-with)
+  - [What I Learned](#what-i-learned)
+  - [Continued Development](#continued-development)
+  - [AI Collaboration](#ai-collaboration)
+- [Author](#author)
 
-**To do this challenge, you need a basic understanding of HTML, CSS and JavaScript.**
+## Overview
 
-## The challenge
+### The Challenge
 
-Your challenge is to build out this newsletter form and get it looking as close to the design as possible.
+Users should be able to:
 
-You can use any tools you like to help you complete the challenge. So if you've got something you'd like to practice, feel free to give it a go.
+- Enter their email address and submit the form.
+- See a success message displaying their email after successful submission.
+- See validation messages when:
+  - The email field is empty.
+  - The email address is incorrectly formatted.
+- View an optimal layout across mobile, tablet, and desktop devices.
+- See hover and focus states for interactive elements.
+- Dismiss the success message and return to the sign-up form.
 
-Your users should be able to:
+### Screenshot
 
-- Add their email and submit the form
-- See a success message with their email after successfully submitting the form
-- See form validation messages if:
-  - The field is left empty
-  - The email address is not formatted correctly
-- View the optimal layout for the interface depending on their device's screen size
-- See hover and focus states for all interactive elements on the page
+![mobile](./captured/iPhone%2012%20Pro-1798215122659.jpeg)
+![tablet](./captured/iPad-1798215150739.jpeg)
+![desktop](./captured/MacBook%20Pro-1798215175011.jpeg)
 
-### Want some support on the challenge? 
+### Links
 
-[Join our community](https://www.frontendmentor.io/community) and ask questions in the **#help** channel.
+- **Solution URL:** [GitHub Repository](https://github.com/RahulJauhari2/newsletter-sign-up)
+- **Live Site URL:** [View Live Project](https://rahuljauhari2.github.io/newsletter-sign-up/)
 
-## Where to find everything
+## My Process
 
-Your task is to build out the project to the designs inside the `/design` folder. You will find both a mobile and a desktop version of the design. 
+### Built With
 
-The designs are in JPG static format. Using JPGs will mean that you'll need to use your best judgment for styles such as `font-size`, `padding` and `margin`. 
+- Semantic HTML5
+- CSS Custom Properties
+- Flexbox
+- CSS Grid
+- Mobile-first Workflow
+- Vanilla JavaScript
+- DOM Manipulation
+- Custom Form Validation
+- Responsive Images using the `<picture>` element
 
-If you would like the Figma design file to gain experience using professional tools and build more accurate projects faster, you can [subscribe as a PRO member](https://www.frontendmentor.io/pro).
+### What I Learned
 
-All the required assets for this project are in the `/assets` folder. The images are already exported for the correct screen size and optimized.
+During this project, I improved my understanding of several important frontend development concepts.
 
-We also include variable and static font files for the required fonts for this project. You can choose to either link to Google Fonts or use the local font files to host the fonts yourself. Note that we've removed the static font files for the font weights that aren't needed for this project.
+#### 1. JavaScript – DRY & Clean State
 
-There is also a `style-guide.md` file containing the information you'll need, such as color palette and fonts.
+- Learned to follow the **DRY (Don't Repeat Yourself)** principle.
+- Used reusable helper functions such as `toggleView()` to reduce repeated code.
+- Improved my understanding of DOM manipulation and event handling.
+- Learned to manage form validation and success messages.
+- Understood the importance of proper `return` statements.
 
-## Using AI coding assistants
 
-We've included two files to help you if you're using AI coding assistants (like Claude, GitHub Copilot, Cursor, etc.) while working on this challenge:
+#### 2. CSS – Layout & Specificity
 
-- `AGENTS.md` - Contains detailed instructions for AI assistants on how to help you with this challenge. It's tailored to this challenge's difficulty level, so the AI will provide guidance appropriate to your learning stage—offering more support for beginner challenges and encouraging more independence on advanced ones.
-- `CLAUDE.md` - A pointer file that directs Claude-based tools to the AGENTS.md instructions.
+- Improved my understanding of Flexbox and CSS Grid.
+- Learned to avoid magic numbers such as `margin-top: 250px`.
+- Practised using flexible layout properties like `margin-top: auto` and `min-height: 100vh`.
+- Improved my understanding of CSS specificity.
+- Learned how class selectors, ID selectors, and the CSS cascade affect styling.
 
-**How to use them:** You don't need to do anything! These files are automatically detected by most AI coding tools. The AI will read them and adjust its behavior to be a better learning partner—guiding you toward solutions rather than just giving you the answers.
+#### 3. Responsive Design
 
-**Note:** These files are designed to help you *learn*, not to do the work for you. The AI is instructed to ask questions, give hints, and explain concepts rather than writing complete solutions.
+- Practised building responsive layouts using a mobile-first approach.
+- Learned how to adjust layouts for different screen sizes.
+- Used the `<picture>` element to display appropriate images for different devices.
+- Learned to use forward slashes (`/`) in image paths.
 
-## Building your project
+#### 4. HTML & Accessibility
 
-Feel free to use any workflow that you feel comfortable with. Below is a suggested process, but do not feel like you need to follow these steps:
+- Improved my understanding of semantic HTML.
+- Learned to avoid unnecessary wrapper `<div>` elements.
+- Understood the importance of unique IDs.
+- Practised custom form validation using `novalidate`.
+- Learned how `aria-live` can help announce validation messages to screen reader users.
 
-1. Initialize your project as a public repository on [GitHub](https://github.com/). Creating a repo will make it easier to share your code with the community if you need help. If you're not sure how to do this, [have a read-through of this Try Git resource](https://try.github.io/).
-2. Configure your repository to publish your code to a web address. This will also be useful if you need some help during a challenge as you can share the URL for your project with your repo URL. There are a number of ways to do this, and we provide some recommendations below.
-3. Look through the designs to start planning out how you'll tackle the project. This step is crucial to help you think ahead for CSS classes to create reusable styles.
-4. Before adding any styles, structure your content with HTML. Writing your HTML first can help focus your attention on creating well-structured content.
-5. Write out the base styles for your project, including general content styles, such as `font-family` and `font-size`.
-6. Start adding styles to the top of the page and work down. Only move on to the next section once you're happy you've completed the area you're working on.
+### Continued Development
 
-## Deploying your project
+In future projects, I want to focus on improving the following areas:
 
-As mentioned above, there are many ways to host your project for free. Our recommended hosts are:
+#### JavaScript
+- Write cleaner and more reusable functions.
+- Improve state management.
+- Reduce code duplication.
+- Improve form validation logic.
 
-- [GitHub Pages](https://pages.github.com/)
-- [Vercel](https://vercel.com/)
-- [Netlify](https://www.netlify.com/)
+#### CSS
+- Strengthen my understanding of Flexbox and Grid.
+- Avoid unnecessary fixed margins and magic numbers.
+- Improve CSS specificity and cascade knowledge.
+- Write more maintainable CSS.
 
-You can host your site using one of these solutions or any of our other trusted providers. [Read more about our recommended and trusted hosts](https://www.frontendmentor.io/guides/hosting-your-solution).
+#### Responsive Design
+- Improve mobile-first development skills.
+- Practise responsive image techniques.
+- Build layouts that adapt smoothly to different screen sizes.
 
-## Create a custom `README.md`
+#### HTML & Accessibility
+- Write cleaner semantic HTML.
+- Improve keyboard accessibility.
+- Build more accessible forms.
+- Improve error messages and screen reader support.
 
-We strongly recommend overwriting this `README.md` with a custom one. We've provided a template inside the [`README-template.md`](./README-template.md) file in this starter code.
+### AI Collaboration
 
-The template provides a guide for what to add. A custom `README` will help you explain your project and reflect on your learnings. Please feel free to edit our template as much as you like.
+I used Microsoft Copilot as a learning assistant during this project.
 
-Once you've added your information to the template, delete this file and rename the `README-template.md` file to `README.md`. That will make it show up as your repository's README file.
+AI assistance helped me:
 
-## Submitting your solution
+- Understand JavaScript logic and DOM manipulation.
+- Identify opportunities to simplify repeated code.
+- Improve CSS layout and responsiveness.
+- Understand form validation and accessibility concepts.
+- Review my code and identify areas for improvement.
 
-Submit your solution on the platform for the rest of the community to see. Follow our ["Complete guide to submitting solutions"](https://www.frontendmentor.io/guides/how-to-submit-solutions) for tips on how to do this.
+I focused on understanding the suggested improvements rather than simply copying solutions.
 
-Remember, if you're looking for feedback on your solution, be sure to ask questions when submitting it. The more specific and detailed you are with your questions, the higher the chance you'll get valuable feedback from the community.
+## Author
 
-## Sharing your solution
+- **Name:** Rahul Jauhari
+- **Frontend Mentor:** [@RahulJauhari2](https://www.frontendmentor.io/profile/RahulJauhari2)
+- **Twitter:** [@Rahul_jauhari87](https://twitter.com/Rahul_jauhari87)
+- **GitHub:** [RahulJauhari2](https://github.com/RahulJauhari2)
 
-There are multiple places you can share your solution:
 
-1. Share your solution page in the **#finished-projects** channel of our [community](https://www.frontendmentor.io/community). 
-2. Share on [X (formerly Twitter)](https://x.com/frontendmentor) and mention **@frontendmentor**, including the repo and live URLs in your post. We'd love to take a look at what you've built and help share it around.
-3. Share your solution on [LinkedIn](https://www.linkedin.com/company/frontend-mentor/).
-4. Blog about your experience building your project. Writing about your workflow, technical choices, and talking through your code is a brilliant way to reinforce what you've learned. Great platforms to write on are [dev.to](https://dev.to/), [Hashnode](https://hashnode.com/), and [CodeNewbie](https://community.codenewbie.org/).
-
-We provide templates to help you share your solution once you've submitted it on the platform. Please do edit them and include specific questions when you're looking for feedback. 
-
-The more specific you are with your questions the more likely it is that another member of the community will give you feedback.
-
-## Got feedback for us?
-
-We love receiving feedback! We're always looking to improve our challenges and our platform. So if you have anything you'd like to mention, please email hi[at]frontendmentor[dot]io.
-
-This challenge is completely free. Please share it with anyone who will find it useful for practice.
-
-**Have fun building!** 🚀
+**Thanks for checking out my project!**
