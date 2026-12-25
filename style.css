@@ -173,14 +173,13 @@ label {
   }
   main {
     background-color: var(--White);
-    width: auto;
-    max-width: 600px;
+    width: 100%;
     border-radius: 8px;
   }
   .card {
     flex-direction: column;
     gap: 20px;
-    padding: calc(var(--space-4) * 2);
+    padding: 0;
   }
   .attribution a {
     color: var(--White);
