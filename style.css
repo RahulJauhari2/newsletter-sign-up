@@ -49,7 +49,7 @@ main {
   display: flex;
   flex-direction: column;
   gap: 32px;
-  max-width: 325px;
+  width: 100%;
   margin-inline: auto;
 }
 h1 {
@@ -95,9 +95,7 @@ li {
   width: 100%;
   object-fit: cover;
   display: block;
-  margin: 4px;
   overflow: hidden;
-  padding: 16px;
 }
 .success-msg {
   display: flex;
@@ -175,6 +173,7 @@ label {
   }
   main {
     background-color: var(--White);
+    width: auto;
     max-width: 600px;
     border-radius: 8px;
   }
